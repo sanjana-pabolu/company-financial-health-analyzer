@@ -1,0 +1,102 @@
+Ticker,Company Name,Sector,Industry,Year,Total Assets ($M),Current Assets ($M),Current Liabilities ($M),Retained Earnings ($M),EBIT ($M),Market Cap ($M),Total Liabilities ($M),Total Revenue ($M),Altman Z-Score,Risk Zone
+MSFT,Microsoft Corporation,Technology,Software - Infrastructure,2020,301311,181915,72310,34540,52959,1540000,183007,143015.0,6.7,Safe Zone
+MSFT,Microsoft Corporation,Technology,Software - Infrastructure,2021,333779,184406,88657,57055,69916,2040000,191791,168088.0,8.16,Safe Zone
+MSFT,Microsoft Corporation,Technology,Software - Infrastructure,2022,364840,169684,95082,84281,83383,1920000,198298,198270.0,7.68,Safe Zone
+MSFT,Microsoft Corporation,Technology,Software - Infrastructure,2023,411976,184257,104149,118848,88523,2530000,205753,211915.0,9.24,Safe Zone
+MSFT,Microsoft Corporation,Technology,Software - Infrastructure,2024,512163,223400,115000,154000,109433,3150000,243686,245122.0,9.61,Safe Zone
+AAPL,Apple Inc.,Technology,Consumer Electronics,2020,323888,143713,105392,14966,66288,1980000,258549,274515.0,6.32,Safe Zone
+AAPL,Apple Inc.,Technology,Consumer Electronics,2021,351002,134836,125481,5562,108949,2450000,287912,365817.0,7.23,Safe Zone
+AAPL,Apple Inc.,Technology,Consumer Electronics,2022,352755,135405,153982,-3068,119437,2220000,302083,394328.0,6.57,Safe Zone
+AAPL,Apple Inc.,Technology,Consumer Electronics,2023,352583,143566,145308,-214,114301,2800000,290437,383285.0,7.93,Safe Zone
+AAPL,Apple Inc.,Technology,Consumer Electronics,2024,364980,153000,148000,4200,123216,3450000,298000,391035.0,9.16,Safe Zone
+GOOGL,Alphabet Inc.,Technology,Internet Content & Information,2020,319616,174296,44853,163401,41224,1180000,97072,182527.0,9.49,Safe Zone
+GOOGL,Alphabet Inc.,Technology,Internet Content & Information,2021,359268,188143,64254,191484,78714,1920000,107633,257637.0,13.3,Safe Zone
+GOOGL,Alphabet Inc.,Technology,Internet Content & Information,2022,365264,164795,69300,195563,74842,1150000,109122,282836.0,8.84,Safe Zone
+GOOGL,Alphabet Inc.,Technology,Internet Content & Information,2023,402392,177963,81682,218204,84293,1750000,118944,307394.0,11.33,Safe Zone
+GOOGL,Alphabet Inc.,Technology,Internet Content & Information,2024,435000,198000,89000,255000,105000,2100000,125000,348000.0,12.8,Safe Zone
+INTC,Intel Corporation,Technology,Semiconductors,2020,153191,35749,24898,77149,23678,204000,74153,77867.0,3.46,Safe Zone
+INTC,Intel Corporation,Technology,Semiconductors,2021,168406,57579,27361,85934,19456,209000,73015,79024.0,3.5,Safe Zone
+INTC,Intel Corporation,Technology,Semiconductors,2022,182102,50409,32158,87402,2334,109000,78816,63054.0,2.01,Grey Zone
+INTC,Intel Corporation,Technology,Semiconductors,2023,191579,43231,27159,83955,93,175000,81623,54228.0,2.29,Grey Zone
+INTC,Intel Corporation,Technology,Semiconductors,2024,193000,39000,31000,71000,-1800,95000,89000,52500.0,1.45,Distress Zone
+SNOW,Snowflake Inc.,Technology,Software - Cloud Data,2021,5519,4380,750,-1445,-543,68000,1050,592.0,39.06,Safe Zone
+SNOW,Snowflake Inc.,Technology,Software - Cloud Data,2022,6842,4950,1150,-2125,-715,48000,1850,1219.0,15.63,Safe Zone
+SNOW,Snowflake Inc.,Technology,Software - Cloud Data,2023,7654,5210,1640,-2920,-842,52000,2420,2056.0,12.82,Safe Zone
+SNOW,Snowflake Inc.,Technology,Software - Cloud Data,2024,8950,5800,2100,-3800,-980,45000,3200,2806.0,8.29,Safe Zone
+PATH,UiPath Inc.,Technology,Software - Enterprise Automation,2021,2450,1950,380,-720,-110,28000,510,607.0,33.4,Safe Zone
+PATH,UiPath Inc.,Technology,Software - Enterprise Automation,2022,2860,2200,490,-1245,-525,11000,680,892.0,9.52,Safe Zone
+PATH,UiPath Inc.,Technology,Software - Enterprise Automation,2023,2980,2150,560,-1570,-328,8500,790,1058.0,6.35,Safe Zone
+PATH,UiPath Inc.,Technology,Software - Enterprise Automation,2024,3120,2280,610,-1650,-80,7200,840,1308.0,5.38,Safe Zone
+SQ,"Block, Inc.",Technology,Fintech & Payments,2020,9870,5210,4120,-295,-19,98000,7210,9498.0,9.2,Safe Zone
+SQ,"Block, Inc.",Technology,Fintech & Payments,2021,18920,8940,6150,-125,161,74000,15880,17661.0,3.93,Safe Zone
+SQ,"Block, Inc.",Technology,Fintech & Payments,2022,31390,13200,11400,-665,-625,38000,14200,17532.0,2.14,Grey Zone
+SQ,"Block, Inc.",Technology,Fintech & Payments,2023,35400,16100,13900,-675,245,46000,16800,21915.0,2.33,Grey Zone
+SQ,"Block, Inc.",Technology,Fintech & Payments,2024,38200,18500,14800,120,650,48000,17900,24100.0,2.42,Grey Zone
+CAT,Caterpillar Inc.,Manufacturing,Heavy Machinery,2020,78324,38320,26800,34100,4565,98000,63100,41748.0,2.44,Grey Zone
+CAT,Caterpillar Inc.,Manufacturing,Heavy Machinery,2021,82793,42100,28900,37200,6882,112000,66200,50971.0,2.73,Grey Zone
+CAT,Caterpillar Inc.,Manufacturing,Heavy Machinery,2022,81943,43500,31200,39800,7904,124000,66100,59427.0,3.03,Safe Zone
+CAT,Caterpillar Inc.,Manufacturing,Heavy Machinery,2023,87483,48100,33400,46500,13000,149000,68800,67060.0,3.5,Safe Zone
+CAT,Caterpillar Inc.,Manufacturing,Heavy Machinery,2024,90500,51200,34800,52000,14200,175000,70100,68200.0,3.79,Safe Zone
+DE,Deere & Company,Manufacturing,Agricultural Machinery,2020,75091,41200,24100,26100,3760,83000,62100,35540.0,2.2,Grey Zone
+DE,Deere & Company,Manufacturing,Agricultural Machinery,2021,84114,47800,27300,31400,7680,105000,65700,44024.0,2.6,Grey Zone
+DE,Deere & Company,Manufacturing,Agricultural Machinery,2022,90044,52100,31500,37500,9950,128000,69200,52577.0,2.92,Grey Zone
+DE,Deere & Company,Manufacturing,Agricultural Machinery,2023,103239,61200,36100,47200,13650,115000,79800,61251.0,2.83,Grey Zone
+DE,Deere & Company,Manufacturing,Agricultural Machinery,2024,98000,56000,33000,50100,9800,110000,74000,51500.0,2.74,Grey Zone
+MMM,3M Company,Manufacturing,Diversified Industrials,2020,47344,16400,10600,44200,7160,101000,34400,32184.0,4.39,Safe Zone
+MMM,3M Company,Manufacturing,Diversified Industrials,2021,47072,15800,11200,46800,7370,102000,32000,35355.0,4.69,Safe Zone
+MMM,3M Company,Manufacturing,Diversified Industrials,2022,46455,15400,11800,47100,6540,67000,31700,34229.0,3.98,Safe Zone
+MMM,3M Company,Manufacturing,Diversified Industrials,2023,50580,15900,14200,38100,-7980,59000,45600,32681.0,2.0,Grey Zone
+MMM,3M Company,Manufacturing,Diversified Industrials,2024,42100,14200,11500,40200,5600,72000,36100,24500.0,3.63,Safe Zone
+GE,GE Aerospace (General Electric),Manufacturing,Aerospace & Defense Machinery,2020,255500,78200,64100,81000,-1650,92000,218000,79619.0,1.05,Distress Zone
+GE,GE Aerospace (General Electric),Manufacturing,Aerospace & Defense Machinery,2021,198900,64500,53200,74500,2340,104000,158000,74196.0,1.4,Distress Zone
+GE,GE Aerospace (General Electric),Manufacturing,Aerospace & Defense Machinery,2022,186300,62100,49800,76800,2980,91000,149000,76555.0,1.49,Distress Zone
+GE,GE Aerospace (General Electric),Manufacturing,Aerospace & Defense Machinery,2023,163000,59400,45200,84100,5710,138000,133000,67954.0,1.98,Grey Zone
+GE,GE Aerospace (General Electric),Manufacturing,Aerospace & Defense Machinery,2024,128000,48500,36200,92000,7400,190000,98000,39200.0,2.78,Grey Zone
+F,Ford Motor Company,Manufacturing,Automotive,2020,267261,114200,92100,23400,-3810,35000,236000,127144.0,0.74,Distress Zone
+F,Ford Motor Company,Manufacturing,Automotive,2021,257035,118400,94800,38900,4470,83000,208400,136341.0,1.15,Distress Zone
+F,Ford Motor Company,Manufacturing,Automotive,2022,255884,112300,95600,36100,6270,46000,212700,158057.0,1.1,Distress Zone
+F,Ford Motor Company,Manufacturing,Automotive,2023,273300,120500,102400,37200,5460,48000,230100,176191.0,1.11,Distress Zone
+F,Ford Motor Company,Manufacturing,Automotive,2024,282000,124000,105000,38500,4800,44000,239000,182000.0,1.08,Distress Zone
+BA,The Boeing Company,Manufacturing,Aerospace & Defense,2020,152136,83100,87200,41200,-8659,121000,170200,58158.0,0.97,Distress Zone
+BA,The Boeing Company,Manufacturing,Aerospace & Defense,2021,138552,78200,86100,37400,-2898,118000,153500,62286.0,1.15,Distress Zone
+BA,The Boeing Company,Manufacturing,Aerospace & Defense,2022,137100,80100,88400,32800,-3540,114000,153000,66608.0,1.11,Distress Zone
+BA,The Boeing Company,Manufacturing,Aerospace & Defense,2023,137000,79400,89200,30400,-770,158000,154000,77794.0,1.39,Distress Zone
+BA,The Boeing Company,Manufacturing,Aerospace & Defense,2024,134000,76000,92000,26100,-3900,108000,158000,71200.0,0.97,Distress Zone
+NKLA,Nikola Corporation,Manufacturing,Zero-Emission Commercial Vehicles,2021,1280,580,240,-1180,-694,3900,390,0.2,3.24,Safe Zone
+NKLA,Nikola Corporation,Manufacturing,Zero-Emission Commercial Vehicles,2022,1190,410,310,-1960,-784,1200,510,50.0,-2.93,Distress Zone
+NKLA,Nikola Corporation,Manufacturing,Zero-Emission Commercial Vehicles,2023,885,290,340,-2920,-940,850,620,36.0,-7.33,Distress Zone
+NKLA,Nikola Corporation,Manufacturing,Zero-Emission Commercial Vehicles,2024,640,180,290,-3540,-620,320,580,42.0,-10.75,Distress Zone
+WMT,Walmart Inc.,Consumer Retail,Discount Stores & Grocery,2020,236495,61806,77790,83943,20568,325000,154600,523964.0,4.18,Safe Zone
+WMT,Walmart Inc.,Consumer Retail,Discount Stores & Grocery,2021,252496,90067,92645,88763,22548,395000,164965,559151.0,4.43,Safe Zone
+WMT,Walmart Inc.,Consumer Retail,Discount Stores & Grocery,2022,244860,81070,87379,86909,25942,380000,152969,572754.0,4.65,Safe Zone
+WMT,Walmart Inc.,Consumer Retail,Discount Stores & Grocery,2023,243197,75655,92198,83253,20428,435000,160000,611289.0,4.82,Safe Zone
+WMT,Walmart Inc.,Consumer Retail,Discount Stores & Grocery,2024,252435,76800,94100,87400,27011,550000,168000,648125.0,5.29,Safe Zone
+COST,Costco Wholesale Corporation,Consumer Retail,Warehouse Clubs,2020,55556,28114,22915,15215,5435,152000,36851,166761.0,6.3,Safe Zone
+COST,Costco Wholesale Corporation,Consumer Retail,Warehouse Clubs,2021,59268,29853,25055,17540,6708,201000,41190,195929.0,7.12,Safe Zone
+COST,Costco Wholesale Corporation,Consumer Retail,Warehouse Clubs,2022,64166,32800,28900,20400,7793,215000,43500,226954.0,7.42,Safe Zone
+COST,Costco Wholesale Corporation,Consumer Retail,Warehouse Clubs,2023,68994,35700,31200,23600,8114,250000,44300,242290.0,7.84,Safe Zone
+COST,Costco Wholesale Corporation,Consumer Retail,Warehouse Clubs,2024,73200,38400,32800,27100,9300,380000,46500,254400.0,9.41,Safe Zone
+TGT,Target Corporation,Consumer Retail,General Merchandise Stores,2020,51248,16600,16200,12800,4658,88000,36800,93561.0,3.92,Safe Zone
+TGT,Target Corporation,Consumer Retail,General Merchandise Stores,2021,53811,19800,19500,14100,8946,110000,40900,106005.0,4.51,Safe Zone
+TGT,Target Corporation,Consumer Retail,General Merchandise Stores,2022,53335,18200,20100,12900,3848,71000,42100,109120.0,3.59,Safe Zone
+TGT,Target Corporation,Consumer Retail,General Merchandise Stores,2023,55356,17800,19800,13900,5711,66000,41900,107412.0,3.53,Safe Zone
+TGT,Target Corporation,Consumer Retail,General Merchandise Stores,2024,54800,18100,19200,15200,5650,69000,41200,106500.0,3.65,Safe Zone
+HD,"The Home Depot, Inc.",Consumer Retail,Home Improvement Retail,2020,70581,22400,21800,58100,18278,285000,67282,132110.0,6.43,Safe Zone
+HD,"The Home Depot, Inc.",Consumer Retail,Home Improvement Retail,2021,71876,29055,26900,66800,23040,420000,73400,151158.0,7.93,Safe Zone
+HD,"The Home Depot, Inc.",Consumer Retail,Home Improvement Retail,2022,76449,28900,27200,74100,24035,320000,74900,157403.0,7.04,Safe Zone
+HD,"The Home Depot, Inc.",Consumer Retail,Home Improvement Retail,2023,76500,26800,26100,78200,21740,345000,75100,152669.0,7.13,Safe Zone
+HD,"The Home Depot, Inc.",Consumer Retail,Home Improvement Retail,2024,88500,29500,28900,82100,22400,395000,84200,155000.0,6.71,Safe Zone
+M,"Macy's, Inc.",Consumer Retail,Department Stores,2020,15814,6250,5600,2400,-4200,3500,13400,17346.0,0.64,Distress Zone
+M,"Macy's, Inc.",Consumer Retail,Department Stores,2021,16980,7120,5890,3650,2180,7800,13800,24460.0,2.59,Grey Zone
+M,"Macy's, Inc.",Consumer Retail,Department Stores,2022,16750,6890,5940,4480,1820,5900,12600,24442.0,2.54,Grey Zone
+M,"Macy's, Inc.",Consumer Retail,Department Stores,2023,16210,6450,5710,4320,1050,5400,12100,23092.0,2.33,Grey Zone
+M,"Macy's, Inc.",Consumer Retail,Department Stores,2024,15800,6100,5500,4100,780,4800,11900,22400.0,2.23,Grey Zone
+BBBY,Bed Bath & Beyond Inc. (Historical Case),Consumer Retail,Home Furnishings (Chapter 11),2020,6620,2720,2140,1420,-610,2100,5280,9283.0,1.74,Distress Zone
+BBBY,Bed Bath & Beyond Inc. (Historical Case),Consumer Retail,Home Furnishings (Chapter 11),2021,5280,2150,2210,480,-480,1500,5120,7868.0,1.48,Distress Zone
+BBBY,Bed Bath & Beyond Inc. (Historical Case),Consumer Retail,Home Furnishings (Chapter 11),2022,4401,1680,2410,-1200,-980,250,5200,5344.0,-0.07,Distress Zone
+BBBY,Bed Bath & Beyond Inc. (Historical Case),Consumer Retail,Home Furnishings (Chapter 11),2023,3200,920,2850,-3100,-1450,45,4900,3800.0,-2.38,Distress Zone
+GME,GameStop Corp.,Consumer Retail,Specialty Retail,2020,2707,1680,1820,-310,-238,1200,2270,5089.0,1.68,Distress Zone
+GME,GameStop Corp.,Consumer Retail,Specialty Retail,2021,3816,2780,1640,-690,-368,11500,2210,6011.0,4.48,Safe Zone
+GME,GameStop Corp.,Consumer Retail,Specialty Retail,2022,3113,2350,1580,-995,-313,5800,1790,5927.0,3.37,Safe Zone
+GME,GameStop Corp.,Consumer Retail,Specialty Retail,2023,3140,2380,1460,-1010,18,5400,1810,5273.0,3.39,Safe Zone
+GME,GameStop Corp.,Consumer Retail,Specialty Retail,2024,4850,4200,1250,-980,65,9200,1520,4600.0,5.07,Safe Zone
